@@ -1,0 +1,11 @@
+.footer-animated-gradient {
+  background: linear-gradient(270deg, #2563eb, #3b82f6, #fefefe, #fde047, #2563eb);
+  background-size: 800% 800%;
+  animation: gradientMove 10s ease-in-out infinite;
+}
+
+@keyframes gradientMove {
+  0% {background-position:0% 50%;}
+  50% {background-position:100% 50%;}
+  100% {background-position:0% 50%;}
+}
